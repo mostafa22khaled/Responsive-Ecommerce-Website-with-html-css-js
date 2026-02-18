@@ -3,6 +3,8 @@
 A modern, fully responsive, and interactive front-end template for a fashion e-commerce website.
 Built using HTML5, CSS3, and Vanilla JavaScript, this project demonstrates strong UI/UX design principles and clean front-end architecture.
 
+My site is live at https://mostafa22khaled.github.io/Responsive-Ecommerce-Website-with-html-css-js/
+
 🌐 Project Overview
 
 Evara is a multi-page e-commerce template designed to simulate a real online fashion store experience.
